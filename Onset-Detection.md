@@ -1,5 +1,3 @@
-Includes various functions related to onset detection
-
 ## GetEnergyDifference
 ![](https://github.com/gtreshchev/AudioAnalysisTools/raw/main/Resources/Documentation/getenergydifference.jpg)
 Calculate the energy difference between current and previous energy sum
