@@ -1,0 +1,12 @@
+Audio Analysis Tools is an open-source plugin for Unreal Engine. Provides a variety of functions for analyzing audio data. Works in conjunction with the [Runtime Audio Importer](https://github.com/gtreshchev/RuntimeAudioImporter) plugin.
+
+## How to install
+There're two ways to install the plugin:
+1. [Through the marketplace](https://www.unrealengine.com/marketplace/product/audio-analysis-tools).
+2. Manual installation. Select and download [the release](https://github.com/gtreshchev/AudioAnalysisTools/releases) for the required engine version, extract the archive into your plugins project folder to get the following path: **"[ProjectName] / Plugins / AudioAnalysisTools"**.
+
+## Basic internal description
+The plugin analyzes all data at runtime by feeding an audio frame to the analyzer while the sound is playing. The analysis uses data calculated by Fast Fourier Transform.
+
+## Example of getting the spectral difference as the sound wave plays
+![](https://github.com/gtreshchev/AudioAnalysisTools/raw/main/Resources/Documentation/fullexample.jpg)
