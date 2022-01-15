@@ -4,11 +4,11 @@ Calculate the energy difference between current and previous energy sum
 
 ## GetSpectralDifference
 ![](https://github.com/gtreshchev/AudioAnalysisTools/raw/main/Resources/Documentation/getspectraldifference.jpg)
-Calculate the spectral difference between the current magnitude spectrum and the previous magnitude spectrum
+Calculate the spectral difference between the current and the previous magnitude spectrum
 
 ## GetSpectralDifferenceHWR
 ![](https://github.com/gtreshchev/AudioAnalysisTools/raw/main/Resources/Documentation/getspectraldifferencehwr.jpg)
-Calculate the half wave rectified spectral difference between the current magnitude spectrum and the previous magnitude spectrum
+Calculate the half wave rectified spectral difference between the current and the previous magnitude spectrum
 
 ## GetComplexSpectralDifference
 ![](https://github.com/gtreshchev/AudioAnalysisTools/raw/main/Resources/Documentation/getcomplexspectraldifference.jpg)
