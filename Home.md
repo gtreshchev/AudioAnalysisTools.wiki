@@ -1,3 +1,5 @@
+![Audio Analysis Tools Documentation](https://github.com/gtreshchev/AudioAnalysisTools/raw/main/Resources/Documentation/banner.jpg)
+
 Audio Analysis Tools is an open-source plugin for Unreal Engine. Provides a variety of functions for analyzing audio data. Works in conjunction with the [Runtime Audio Importer](https://github.com/gtreshchev/RuntimeAudioImporter) plugin.
 
 ## How to install
