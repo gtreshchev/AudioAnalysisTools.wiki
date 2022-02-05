@@ -8,5 +8,5 @@ There're two ways to install the plugin:
 ## Basic internal description
 The plugin analyzes all data at runtime by feeding an audio frame to the analyzer while the sound is playing. The analysis uses data calculated by Fast Fourier Transform.
 
-## Example of getting the spectral difference as the sound wave plays
-![](https://github.com/gtreshchev/AudioAnalysisTools/raw/main/Resources/Documentation/fullexample.jpg)
+## Example of detecting a beat as a sound wave is played
+![](https://github.com/gtreshchev/AudioAnalysisTools/raw/main/Resources/Documentation/beatdetectingexample.jpg)
