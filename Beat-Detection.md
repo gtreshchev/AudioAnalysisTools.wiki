@@ -40,4 +40,4 @@ Get the value of the specified sub-band
 
 
 ## Note
-**By default the maximum sub-band index is "31".**
+**By default the maximum sub-band index is 31.**
