@@ -29,7 +29,7 @@ Calculate if there was a hit-hat beat in the processed magnitude spectrum
 ## Is Beat Range
 ![](https://github.com/gtreshchev/AudioAnalysisTools/raw/main/Resources/Documentation/isbeatrange.jpg)
 
-Calculate if there is a beat within the given sub-bands span. By default the maximum sub-band index is "31"
+Calculate if there is a beat within the given sub-bands span
 
 
 
@@ -37,3 +37,7 @@ Calculate if there is a beat within the given sub-bands span. By default the max
 ![](https://github.com/gtreshchev/AudioAnalysisTools/raw/main/Resources/Documentation/getband.jpg)
 
 Get the value of the specified sub-band
+
+
+## Note
+**By default the maximum sub-band index is "31".**
