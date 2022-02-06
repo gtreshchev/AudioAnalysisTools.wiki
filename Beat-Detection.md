@@ -22,7 +22,7 @@ Calculate if there was a snare drum beat in the processed magnitude spectrum
 ## Is Hi Hat
 ![](https://github.com/gtreshchev/AudioAnalysisTools/raw/main/Resources/Documentation/ishihat.jpg)
 
-Calculate if there was a hit-hat beat in the processed magnitude spectrum
+Calculate if there was a hi-hat beat in the processed magnitude spectrum
 
 
 
