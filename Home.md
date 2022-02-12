@@ -7,6 +7,8 @@ There're two ways to install the plugin:
 1. [Through the marketplace](https://www.unrealengine.com/marketplace/product/audio-analysis-tools).
 2. Manual installation. Select and download [the release](https://github.com/gtreshchev/AudioAnalysisTools/releases) for the required engine version, extract the archive into your plugins project folder to get the following path: **"[ProjectName] / Plugins / AudioAnalysisTools"**.
 
+When using the GitHub version, you must first install the [Runtime Audio Importer](https://github.com/gtreshchev/RuntimeAudioImporter) as the plugin depends on it.
+
 ## Basic internal description
 The plugin analyzes all data at runtime by feeding an audio frame to the analyzer while the sound is playing. The analysis uses data calculated by Fast Fourier Transform.
 
