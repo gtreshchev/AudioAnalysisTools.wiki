@@ -31,10 +31,10 @@ Next, you need to play the sound wave as you want (after playing, you will be ab
 
 ***
 
-After playing, you need to call **ProcessAudioFrame** where to put the **PCM Data** returned from the **On Generate PCM Data** delegate. At this point, the FFT data will be calculated.
+After playing, you need to call **ProcessAudioFrames** where to put the **PCM Data** returned from the **On Generate PCM Data** delegate. At this point, the FFT data will be calculated.
 
 <p align="center">
-<img src="https://github.com/gtreshchev/AudioAnalysisTools/raw/main/Resources/Documentation/processaudioframeexample.jpg" alt="An example of processing an audio frame">
+<img src="https://github.com/gtreshchev/AudioAnalysisTools/raw/main/Resources/Documentation/processaudioframesexample.jpg" alt="An example of processing audio frames">
 </p>
 
 ***
