@@ -2,7 +2,7 @@ The idea behind the plugin is to analyze the audio data in real time as the soun
 
 
 The plugin is supposed to be used like this:
-**Import sound wave -> Play sound wave -> Analyze audio data as the sound wave plays**
+**Import sound wave -> Play sound wave -> Analyze audio data as the sound wave plays**.
 
 
 ***
