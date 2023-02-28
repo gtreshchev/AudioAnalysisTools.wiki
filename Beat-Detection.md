@@ -1,3 +1,9 @@
+The beat detector employs FFT sub-bands and energy history to perform its analysis. FFT sub-bands are frequency components obtained by breaking down an audio signal into smaller segments using the FFT algorithm.
+
+The default size for FFT sub-bands is 32, and the default energy history size is 41. You can customize these sizes to suit your needs by using the appropriate functions.
+
+![](https://github.com/gtreshchev/AudioAnalysisTools/raw/main/Resources/Documentation/updatesubbandandenergyhistory.jpg)
+
 ## Is Beat
 ![](https://github.com/gtreshchev/AudioAnalysisTools/raw/main/Resources/Documentation/isbeat.jpg)
 
