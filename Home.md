@@ -16,3 +16,6 @@ The plugin analyzes all data at runtime by feeding an audio frame to the analyze
 
 ## Example of detecting a beat as a sound wave is played
 ![](https://github.com/gtreshchev/AudioAnalysisTools/raw/main/Resources/Documentation/beatdetectingexample.jpg)
+
+## Live example
+[There is an example of a simple Android game that demonstrates the plugin's ability.](https://play.google.com/store/apps/details?id=hop.dash)
