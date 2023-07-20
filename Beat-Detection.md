@@ -35,7 +35,7 @@ Calculate if there was a hi-hat beat in the processed magnitude spectrum.
 ## Is Beat Range
 ![](https://github.com/gtreshchev/AudioAnalysisTools/raw/main/Resources/Documentation/isbeatrange.jpg)
 
-Calculate if there is a beat within the given sub-bands span. If the FFT sub-band size is 32, the range is 0-31.
+Calculate if there is a beat within the given sub-bands span. If the FFT sub-band size is 32 (which is the default value), the range is 0-31.
 
 
 
